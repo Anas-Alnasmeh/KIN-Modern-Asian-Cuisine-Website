@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="KIN - Modern Asian Cuisine. Experience exceptional Asian-fusion dining in an elegant atmosphere.">
+    <title>KIN | Modern Asian Cuisine</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <section class="container">
+            <a href="#home" class="logo">KIN</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#reservation" class="nav-link">Reservation</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <!-- Dark/Light Mode -->
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+            </ul>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </section>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <section class="hero-overlay"></section>
+        <section class="hero-content">
+            <h1 class="hero-title fade-in">&ThinSpace;KIN</h1>
+            <p class="hero-tagline fade-in">Modern Asian Cuisine • Est. 2024</p>
+            <section class="hero-cta fade-in">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#reservation" class="btn btn-secondary">Book a Table</a>
+            </section>
+        </section>
+        <section class="scroll-indicator">
+            <span></span>
+        </section>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <section class="container">
+            <section class="about-grid">
+                <section class="about-image fade-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=600&h=700&fit=crop"
+                        alt="Restaurant interior" loading="lazy">
+                </section>
+                <section class="about-content fade-on-scroll">
+                    <h2 class="section-title">Our Story</h2>
+                    <p class="about-text">
+                        KIN was born from a passion for bringing together the sectionerse culinary traditions of Asia in
+                        a
+                        contemporary setting. Our name, meaning "family" in Korean, reflects our belief that great food
+                        is best shared with loved ones.
+                    </p>
+                    <p class="about-text">
+                        Every dish tells a story of tradition meeting innovation. Our chefs blend time-honored recipes
+                        with modern techniques, creating an unforgettable dining experience that honors the past while
+                        embracing the future.
+                    </p>
+                    <section class="values">
+                        <section class="value-item">
+                            <section class="value-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                                </svg>
+                            </section>
+                            <h3>Fresh Ingredients</h3>
+                            <p>Locally sourced premium quality</p>
+                        </section>
+                        <section class="value-item">
+                            <section class="value-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                </svg>
+                            </section>
+                            <h3>Excellence</h3>
+                            <p>Michelin-trained culinary team</p>
+                        </section>
+                        <section class="value-item">
+                            <section class="value-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                    <circle cx="9" cy="7" r="4" />
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                                </svg>
+                            </section>
+                            <h3>Family First</h3>
+                            <p>Welcoming atmosphere for all</p>
+                        </section>
+                    </section>
+                    <section class="stats">
+                        <section class="stat">
+                            <span class="stat-number" data-target="15">0</span>
+                            <span class="stat-label">Years Experience</span>
+                        </section>
+                        <section class="stat">
+                            <span class="stat-number" data-target="50">0</span>
+                            <span class="stat-label">Signature Dishes</span>
+                        </section>
+                        <section class="stat">
+                            <span class="stat-number" data-target="3">0</span>
+                            <span class="stat-label">Michelin Mentioned</span>
+                        </section>
+                    </section>
+                </section>
+            </section>
+        </section>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <section class="container">
+            <h2 class="section-title fade-on-scroll">Our Menu</h2>
+            <p class="section-subtitle fade-on-scroll">Discover our carefully crafted Asian-fusion dishes</p>
+
+            <!-- Menu Tabs -->
+            <section class="menu-tabs fade-on-scroll">
+                <button class="menu-tab active" data-tab="starters">Starters</button>
+                <button class="menu-tab" data-tab="mains">Main Dishes</button>
+                <button class="menu-tab" data-tab="drinks">Drinks</button>
+                <button class="menu-tab" data-tab="desserts">Desserts</button>
+            </section>
+
+            <!-- Menu Content -->
+            <section class="menu-content">
+                <!-- Starters -->
+                <section class="menu-category active" id="starters">
+                    <section class="menu-grid">
+                        <section class="menu-card">
+                            <section class="menu-card-header">
+                                <h3>Crispy Calamari</h3>
+                                <span class="price">$16</span>
+                            </section>
+                            <p>Lightly fried squid rings with spicy mayo, pickled daikon, and scallions</p>
+                        </section>
+                        <section class="menu-card">
+                            <section class="menu-card-header">
+                                <h3>Wagyu Beef Tartare</h3>
+                                <span class="price">$24</span>
+                            </section>
+                            <p>Premium beef with quail egg, crispy shallots, and truffle oil</p>
+                        </section>
+                        <section class="menu-card">
+                            <section class="menu-card-header">
+                                <h3>Truffle Edamame</h3>
+                                <span class="price">$12</span>
+                            </section>
+                            <p>Steamed soybeans with white truffle oil and flaky sea salt</p>
+                        </section>
+                        <section class="menu-card">
+                            <section class="menu-card-header">
+                                <h3>Tuna Poke</h3>
+                                <span class="price">$18</span>
+                            </section>
+                            <p>Fresh ahi tuna, avocado, mango, sesame, and citrus ponzu</p>
+                        </section>
+                    </section>
+                </section>
+
+                <!-- Main Dishes -->
+                <section class="menu-category" id="mains">
+                    <section class="menu-grid">
+                        <section class="menu-card">
+                            <section class="menu-card-header">
+                                <h3>Miso Black Cod</h3>
+                                <span class="price">$38</span>
+                            </section>
+                            <p>Marinated cod for 72 hours, served with bok choy and ginger sauce</p>
+                        </section>
+                        <section class="menu-card">
+                            <section class="menu-card-header">
+                                <h3>Wagyu Ribeye</h3>
+                                <span class="price">$65</span>
+                            </section>
+                            <p>12oz A5 Wagyu with roasted garlic, seasonal vegetables, and red wine jus</p>
+                        </section>
+                        <section class="menu-card">
+                            <section class="menu-card-header">
+                                <h3>Duck Breast</h3>
+                                <span class="price">$32</span>
+                            </section>
+                            <p>Pan-seared duck with cherry reduction, parsnip puree, and microgreens</p>
+                        </section>
+                        <section class="menu-card">
+                            <section class="menu-card-header">
+                                <h3>Lobster Ramen</h3>
+                                <span class="price">$28</span>
+                            </section>
+                            <p>Rich lobster broth, hand-pulled noodles, soft egg, nori, and sesame</p>
+                        </section>
+                        <section class="menu-card">
+                            <section class="menu-card-header">
+                                <h3>Thai Green Curry</h3>
+                                <span class="price">$26</span>
+                            </section>
+                            <p>Coconut curry with bamboo shoots, Thai basil, and your choice of protein</p>
+                        </section>
+                    </section>
+                </section>
+
+                <!-- Drinks -->
+                <section class="menu-category" id="drinks">
+                    <section class="menu-grid">
+                        <section class="menu-card">
+                            <section class="menu-card-header">
+                                <h3>Lychee Martini</h3>
+                                <span class="price">$14</span>
+                            </section>
+                            <p>Vodka, fresh lychee, lychee liqueur, and a hint of rose water</p>
+                        </section>
+                        <section class="menu-card">
+                            <section class="menu-card-header">
+                                <h3>Yuzu Sour</h3>
+                                <span class="price">$12</span>
+                            </section>
+                            <p>Japanese citrus, whiskey, egg white, and yuzu bitters</p>
+                        </section>
+                        <section class="menu-card">
+                            <section class="menu-card-header">
+                                <h3>Japanese Whisky Neat</h3>
+                                <span class="price">$16</span>
+                            </section>
+                            <p>Premium Yamazaki or Hibiki, served with crystal ice</p>
+                        </section>
+                        <section class="menu-card">
+                            <section class="menu-card-header">
+                                <h3>House Sake</h3>
+                                <span class="price">$9</span>
+                            </section>
+                            <p>Premium Junmai, served warm or cold</p>
+                        </section>
+                    </section>
+                </section>
+
+                <!-- Desserts -->
+                <section class="menu-category" id="desserts">
+                    <section class="menu-grid">
+                        <section class="menu-card">
+                            <section class="menu-card-header">
+                                <h3>Matcha Tiramisu</h3>
+                                <span class="price">$12</span>
+                            </section>
+                            <p>Japanese green tea layers with mascarpone and white chocolate</p>
+                        </section>
+                        <section class="menu-card">
+                            <section class="menu-card-header">
+                                <h3>Coconut Panna Cotta</h3>
+                                <span class="price">$10</span>
+                            </section>
+                            <p>Silky coconut cream with mango coulis and toasted coconut</p>
+                        </section>
+                        <section class="menu-card">
+                            <section class="menu-card-header">
+                                <h3>Mango Sticky Rice</h3>
+                                <span class="price">$11</span>
+                            </section>
+                            <p>Sweet coconut rice with fresh mango and sesame seeds</p>
+                        </section>
+                    </section>
+                </section>
+            </section>
+        </section>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <section class="container">
+            <h2 class="section-title fade-on-scroll">Gallery</h2>
+            <p class="section-subtitle fade-on-scroll">A visual journey through our culinary creations</p>
+
+            <section class="gallery-grid">
+                <section class="gallery-item fade-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1553621042-f6e147245754?w=600&h=400&fit=crop"
+                        alt="Sushi platter" loading="lazy">
+                    <section class="gallery-overlay">
+                        <span>Sushi Selection</span>
+                    </section>
+                </section>
+                <section class="gallery-item fade-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&h=500&fit=crop"
+                        alt="Ramen bowl" loading="lazy">
+                    <section class="gallery-overlay">
+                        <span>Signature Ramen</span>
+                    </section>
+                </section>
+                <section class="gallery-item fade-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&h=450&fit=crop"
+                        alt="Grilled dish" loading="lazy">
+                    <section class="gallery-overlay">
+                        <span>Grilled Specialties</span>
+                    </section>
+                </section>
+                <section class="gallery-item fade-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&h=350&fit=crop"
+                        alt="Restaurant bar" loading="lazy">
+                    <section class="gallery-overlay">
+                        <span>Our Bar</span>
+                    </section>
+                </section>
+                <section class="gallery-item fade-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1579027989536-b7b1f875659b?w=600&h=500&fit=crop"
+                        alt="Dessert" loading="lazy">
+                    <section class="gallery-overlay">
+                        <span>Artisan Desserts</span>
+                    </section>
+                </section>
+                <section class="gallery-item fade-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1534256958597-7fe685cbd745?w=600&h=400&fit=crop"
+                        alt="Private dining" loading="lazy">
+                    <section class="gallery-overlay">
+                        <span>Private Dining</span>
+                    </section>
+                </section>
+                <section class="gallery-item fade-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1595295333158-4742f28fbd85?w=600&h=450&fit=crop"
+                        alt="Cocktails" loading="lazy">
+                    <section class="gallery-overlay">
+                        <span>Signature Cocktails</span>
+                    </section>
+                </section>
+                <section class="gallery-item fade-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=600&h=400&fit=crop"
+                        alt="Chef plating" loading="lazy">
+                    <section class="gallery-overlay">
+                        <span>Chef's Table</span>
+                    </section>
+                </section>
+            </section>
+        </section>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="reservation">
+        <section class="container">
+            <section class="reservation-wrapper">
+                <section class="reservation-info fade-on-scroll">
+                    <h2 class="section-title">Reserve Your Table</h2>
+                    <p class="section-subtitle">Join us for an unforgettable dining experience</p>
+                    <p class="reservation-text">
+                        For reservations for parties larger than 8, please contact us directly by phone. We recommend
+                        booking at least 2 weeks in advance for weekend dining.
+                    </p>
+                    <section class="info-box">
+                        <section class="info-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                            <span>+963 934751169</span>
+                        </section>
+                        <section class="info-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                            <span>anas.kin.alnasmeh@gmail.com</span>
+                        </section>
+                    </section>
+                </section>
+                <section class="reservation-form-wrapper fade-on-scroll">
+                    <form class="reservation-form" id="reservationForm">
+                        <section class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </section>
+                        <section class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="(555) 123-4567"
+                                pattern="[0-9\(\)\-\+\s]+">
+                        </section>
+                        <section class="form-row">
+                            <section class="form-group">
+                                <label for="date">Date *</label>
+                                <input type="date" id="date" name="date" required>
+                            </section>
+                            <section class="form-group">
+                                <label for="time">Time *</label>
+                                <select id="time" name="time" required>
+                                    <option value="">Select time</option>
+                                    <option value="17:00">5:00 PM</option>
+                                    <option value="17:30">5:30 PM</option>
+                                    <option value="18:00">6:00 PM</option>
+                                    <option value="18:30">6:30 PM</option>
+                                    <option value="19:00">7:00 PM</option>
+                                    <option value="19:30">7:30 PM</option>
+                                    <option value="20:00">8:00 PM</option>
+                                    <option value="20:30">8:30 PM</option>
+                                    <option value="21:00">9:00 PM</option>
+                                    <option value="21:30">9:30 PM</option>
+                                </select>
+                            </section>
+                        </section>
+                        <section class="form-group">
+                            <label for="guests">Number of Guests *</label>
+                            <select id="guests" name="guests" required>
+                                <option value="">Select guests</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6 Guests</option>
+                                <option value="7">7 Guests</option>
+                                <option value="8">8 Guests</option>
+                                <option value="9+">9+ Guests (Call Us)</option>
+                            </select>
+                        </section>
+                        <section class="form-group">
+                            <label for="special-requests">Special Requests</label>
+                            <textarea id="special-requests" name="special-requests" rows="3"
+                                placeholder="Allergies, celebrations, seating preferences..."></textarea>
+                        </section>
+                        <button type="submit" class="btn btn-primary btn-full">Reserve Now</button>
+                    </form>
+                </section>
+            </section>
+        </section>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <section class="container">
+            <h2 class="section-title fade-on-scroll">Contact Us</h2>
+            <p class="section-subtitle fade-on-scroll">We'd love to hear from you</p>
+
+            <section class="contact-grid">
+                <section class="contact-info fade-on-scroll">
+                    <h3>Get In Touch</h3>
+                    <section class="contact-item">
+                        <section class="contact-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                        </section>
+                        <section>
+                            <h4>Address</h4>
+                            <p>123 Gourmet Avenue<br>Culinary District, NY 10001</p>
+                        </section>
+                    </section>
+                    <section class="contact-item">
+                        <section class="contact-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                        </section>
+                        <section>
+                            <h4>Phone</h4>
+                            <p>+963 934751169</p>
+                        </section>
+                    </section>
+                    <section class="contact-item">
+                        <section class="contact-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                        </section>
+                        <section>
+                            <h4>Email</h4>
+                            <p>anas.kin.alnasmeh@gmail.com</p>
+                        </section>
+                    </section>
+                </section>
+
+                <section class="contact-hours fade-on-scroll">
+                    <h3>Opening Hours</h3>
+                    <section class="hours-list">
+                        <section class="hours-item">
+                            <span class="hours-day">Monday - Thursday</span>
+                            <span class="hours-time">5:00 PM - 10:00 PM</span>
+                        </section>
+                        <section class="hours-item">
+                            <span class="hours-day">Friday - Saturday</span>
+                            <span class="hours-time">5:00 PM - 11:00 PM</span>
+                        </section>
+                        <section class="hours-item">
+                            <span class="hours-day">Sunday</span>
+                            <span class="hours-time">4:00 PM - 9:00 PM</span>
+                        </section>
+                        <section class="hours-item closed">
+                            <span class="hours-day">Lunch Service</span>
+                            <span class="hours-time">Coming Soon</span>
+                        </section>
+                    </section>
+                </section>
+
+                <section class="contact-form fade-on-scroll">
+                    <h3>Send Us a Message</h3>
+                    <form class="message-form" id="messageForm">
+                        <section class="form-group">
+                            <input type="text" name="name" placeholder="Your Name" required>
+                        </section>
+                        <section class="form-group">
+                            <input type="email" name="email" placeholder="Your Email" required>
+                        </section>
+                        <section class="form-group">
+                            <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+                        </section>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </section>
+            </section>
+
+            <!-- Map Placeholder -->
+            <section class="map-container fade-on-scroll">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9663095919355!2d-74.00425878428698!3d40.74076904379132!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259bf5c1654f3%3A0xc80f9cfce5383d5d!2sGoogle%20NYC!5e0!3m2!1sen!2sus!4v1234567890"
+                    width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade" title="Restaurant Location"></iframe>
+            </section>
+        </section>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <section class="container">
+            <section class="footer-content">
+                <section class="footer-brand">
+                    <h3 class="footer-logo">KIN</h3>
+                    <p>Modern Asian Cuisine</p>
+                    <p>Est. 2024</p>
+                </section>
+                <section class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#reservation">Reservations</a></li>
+                    </ul>
+                </section>
+                <section class="footer-social">
+                    <h4>Follow Us</h4>
+                    <section class="social-links">
+                        <a href="#" aria-label="Instagram" target="_blank">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                        <a href="https://www.facebook.com/share/1JfDc9Ymmz/" aria-label="Facebook" target="_blank">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter" target="_blank">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" />
+                            </svg>
+                        </a>
+                    </section>
+                </section>
+            </section>
+            <section class="footer-bottom">
+                <p>&copy; 2024 KIN Restaurant. All rights reserved.</p>
+            </section>
+        </section>
+    </footer>
+
+    <!-- Success Modal -->
+    <section class="modal" id="successModal">
+        <section class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+            <section class="modal-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                    <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+            </section>
+            <h3>Reservation Confirmed!</h3>
+            <p>Thank you for your reservation. We've sent a confirmation email with all the details.</p>
+            <button class="btn btn-primary" id="modalBtn">Got It</button>
+        </section>
+    </section>
+
+    <!-- Lightbox -->
+    <section class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+        <img src="" alt="Gallery image" id="lightboxImg">
+    </section>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
