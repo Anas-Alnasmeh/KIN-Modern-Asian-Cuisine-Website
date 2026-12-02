@@ -1,15 +1,3 @@
-const debounce = (func, wait) => {
-  let timeout;
-  return function executedFunction(...args) {
-    const later = () => {
-      clearTimeout(timeout);
-      func(...args);
-    };
-    clearTimeout(timeout);
-    timeout = setTimeout(later, wait);
-  };
-};
-
 // ============================================
 // Theme Toggle (Light/Dark Mode)
 // ============================================
@@ -72,20 +60,17 @@ navLinksItems.forEach((link) => {
 const navbar = document.getElementById("navbar");
 let lastScroll = 0;
 
-window.addEventListener(
-  "scroll",
-  debounce(() => {
-    const currentScroll = window.pageYOffset;
+window.addEventListener("scroll", () => {
+  const currentScroll = window.pageYOffset;
 
-    if (currentScroll > 50) {
-      navbar.classList.add("scrolled");
-    } else {
-      navbar.classList.remove("scrolled");
-    }
+  if (currentScroll > 50) {
+    navbar.classList.add("scrolled");
+  } else {
+    navbar.classList.remove("scrolled");
+  }
 
-    lastScroll = currentScroll;
-  }, 10),
-);
+  lastScroll = currentScroll;
+});
 
 // ============================================
 // Smooth Scroll for Navigation Links
@@ -494,17 +479,14 @@ document.head.appendChild(activeLinkStyle);
 const hero = document.querySelector(".hero");
 
 if (hero) {
-  window.addEventListener(
-    "scroll",
-    debounce(() => {
-      const scrollY = window.pageYOffset;
-      const parallaxSpeed = 0.5;
+  window.addEventListener("scroll", () => {
+    const scrollY = window.pageYOffset;
+    const parallaxSpeed = 0.5;
 
-      if (scrollY < window.innerHeight) {
-        hero.style.transform = `translateY(${scrollY * parallaxSpeed}px)`;
-      }
-    }, 10),
-  );
+    if (scrollY < window.innerHeight) {
+      hero.style.transform = `translateY(${scrollY * parallaxSpeed}px)`;
+    }
+  });
 }
 
 // ============================================
