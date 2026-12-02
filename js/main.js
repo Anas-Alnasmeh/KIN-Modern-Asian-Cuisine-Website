@@ -54,9 +54,6 @@ const navLinksItems = document.querySelectorAll(".nav-link");
 hamburger.addEventListener("click", () => {
   hamburger.classList.toggle("active");
   navLinks.classList.toggle("active");
-  document.body.style.overflow = navLinks.classList.contains("active")
-    ? "hidden"
-    : "";
 });
 
 // Close mobile menu on link click
