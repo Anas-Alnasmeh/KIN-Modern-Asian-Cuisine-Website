@@ -453,7 +453,7 @@ if (statsSection) {
 
 const sections = document.querySelectorAll("section[id]");
 
-const scrollSpy = debounce(() => {
+const scrollSpy = () => {
   const scrollY = window.pageYOffset;
 
   sections.forEach((section) => {
@@ -471,7 +471,7 @@ const scrollSpy = debounce(() => {
       }
     }
   });
-}, 50);
+};
 
 window.addEventListener("scroll", scrollSpy);
 
